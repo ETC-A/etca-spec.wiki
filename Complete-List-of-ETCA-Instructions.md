@@ -2,7 +2,7 @@
 
 | Format                    | 1st Byte      | 2nd Byte      | 3rd Byte     |
 |---------------------------|---------------|---------------|--------------|
-| `Register-Register`       | `00 SS CCCC`  | `AAA BBB MM`  |              |
+| `Register-Register`       | `00 SS CCCC`  | `AAA BBB MM`  | `???? ????`  |
 | `Register-Register`       | `111 0 CCCC`  | `C 0 SS CCCC` | `AAA BBB MM` |
 | `Register-Immediate`      | `01 SS CCCC`  | `AAA IIIII`   |              |
 | `Register-Immediate`      | `111 0 CCCC`  | `C 1 SS CCCC` | `AAA IIIII`  |
