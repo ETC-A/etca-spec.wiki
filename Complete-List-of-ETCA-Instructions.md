@@ -12,10 +12,10 @@ Bytes after the 3rd byte are omitted if they exist.
 | `Relative Immediate Call` | `10 1 1 DDDD` | `DDDD DDDD`   |              |
 | `Register-Register`       | `111 0 CCCC`  | `C 0 SS CCCC` | `AAA BBB MM` |
 | `Register-Immediate`      | `111 0 CCCC`  | `C 1 SS CCCC` | `AAA IIIII`  |
-| `Relative Immediate Jump` | `111 10 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
-| `Absolute Immediate Jump` | `111 10 1 SS` | `IIII IIII`   | `IIII IIII`  |
-| `Relative Immediate Call` | `111 11 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
-| `Absolute Immediate Call` | `111 11 1 SS` | `IIII IIII`   | `IIII IIII`  |
+| `Relative Immediate Jump` | `111 10 0 SS` | `DDDD DDDD`   | `???? ????`  |
+| `Absolute Immediate Jump` | `111 10 1 SS` | `IIII IIII`   | `???? ????`  |
+| `Relative Immediate Call` | `111 11 0 SS` | `DDDD DDDD`   | `???? ????`  |
+| `Absolute Immediate Call` | `111 11 1 SS` | `IIII IIII`   | `???? ????`  |
 
 # Defined Instructions
 
