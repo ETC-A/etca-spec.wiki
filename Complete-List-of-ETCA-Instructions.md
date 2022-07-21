@@ -5,17 +5,17 @@ Bytes after the 3rd byte are omitted if they exist.
 | Format                    | 1st Byte      | 2nd Byte      | 3rd Byte     |
 |---------------------------|---------------|---------------|--------------|
 | `Register-Register`       | `00 SS CCCC`  | `AAA BBB MM`  | `???? ????`  |
-| `Register-Register`       | `111 0 CCCC`  | `C 0 SS CCCC` | `AAA BBB MM` |
 | `Register-Immediate`      | `01 SS CCCC`  | `AAA IIIII`   |              |
-| `Register-Immediate`      | `111 0 CCCC`  | `C 1 SS CCCC` | `AAA IIIII`  |
 | `Relative Immediate Jump` | `10 0 D CCCC` | `DDDD DDDD`   |              |
+| `Absolute Register Jump`  | `10 1 0 1111` | `AAA 0 CCCC`  |              |
+| `Absolute Register Call`  | `10 1 0 1111` | `AAA 1 CCCC`  |              |
+| `Relative Immediate Call` | `10 1 1 DDDD` | `DDDD DDDD`   |              |
+| `Register-Register`       | `111 0 CCCC`  | `C 0 SS CCCC` | `AAA BBB MM` |
+| `Register-Immediate`      | `111 0 CCCC`  | `C 1 SS CCCC` | `AAA IIIII`  |
 | `Relative Immediate Jump` | `111 10 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
 | `Absolute Immediate Jump` | `111 10 1 SS` | `IIII IIII`   | `IIII IIII`  |
-| `Absolute Register Jump`  | `10 1 0 1111` | `AAA 0 CCCC`  |              |
-| `Relative Immediate Call` | `10 1 1 DDDD` | `DDDD DDDD`   |              |
 | `Relative Immediate Call` | `111 11 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
 | `Absolute Immediate Call` | `111 11 1 SS` | `IIII IIII`   | `IIII IIII`  |
-| `Absolute Register Call`  | `10 1 0 1111` | `AAA 1 CCCC`  |              |
 
 # Defined Instructions
 
