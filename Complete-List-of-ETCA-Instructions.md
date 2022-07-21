@@ -8,12 +8,12 @@
 | `Register-Immediate`      | `111 0 CCCC`  | `C 1 SS CCCC` | `AAA IIIII`  |
 | `Relative Immediate Jump` | `10 0 D CCCC` | `DDDD DDDD`   |              |
 | `Relative Immediate Jump` | `111 10 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
+| `Absolute Immediate Jump` | `111 10 1 SS` | `IIII IIII`   | `IIII IIII`  |
 | `Absolute Register Jump`  | `10 1 0 1111` | `AAA 0 CCCC`  |              |
-| `Absolute Register Call`  | `10 1 0 1111` | `AAA 1 CCCC`  |              |
 | `Relative Immediate Call` | `10 1 1 DDDD` | `DDDD DDDD`   |              |
 | `Relative Immediate Call` | `111 11 0 SS` | `DDDD DDDD`   | `DDDD DDDD`  |
-| `Absolute Immediate Jump` | `111 10 1 SS` | `IIII IIII`   | `IIII IIII`  |
 | `Absolute Immediate Call` | `111 11 1 SS` | `IIII IIII`   | `IIII IIII`  |
+| `Absolute Register Call`  | `10 1 0 1111` | `AAA 1 CCCC`  |              |
 
 # Defined Instructions
 
