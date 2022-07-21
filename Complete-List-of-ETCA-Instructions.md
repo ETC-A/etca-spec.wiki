@@ -1,5 +1,7 @@
 # Instruction Formats
 
+Bytes after the 3rd byte are omitted if they exist.
+
 | Format                    | 1st Byte      | 2nd Byte      | 3rd Byte     |
 |---------------------------|---------------|---------------|--------------|
 | `Register-Register`       | `00 SS CCCC`  | `AAA BBB MM`  | `???? ????`  |
