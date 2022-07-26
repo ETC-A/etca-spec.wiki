@@ -109,6 +109,22 @@ These instructions are defined but explicitly marked as illegal because they don
 | `111 0 01XX`  | `XX XX XXXX` |
 | `111 0 1XXX`  | `XX XX XXXX` |
 
+# Undefined NOP Instructions
+
+These are the non-canonical NOP instructions which have not been given another purpose.
+
+| 1st Byte     | 2nd Byte     |
+|--------------|--------------|
+| `100 0 1111` | `0000 0001`  |
+| `100 0 1111` | `0000 001X`  |
+| `100 0 1111` | `0000 01XX`  |
+| `100 0 1111` | `0000 1XXX`  |
+| `100 0 1111` | `0001 XXXX`  |
+| `100 0 1111` | `001X XXXX`  |
+| `100 0 1111` | `01XX XXXX`  |
+| `100 0 1111` | `1XXX XXXX`  |
+| `100 1 1111` | `XXXX XXXX`  |
+
 # Undefined Prefixes
 
 | 1st Byte    |
