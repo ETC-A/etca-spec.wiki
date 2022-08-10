@@ -34,7 +34,6 @@ Bytes after the 3rd byte are omitted if they exist.
 | `LOAD`           | `0X SS 1010`  | `XXXX XXXX`  |
 | `STORE`          | `0X SS 1011`  | `XXXX XXXX`  |
 | `POP`            | `00 SS 1100`  | `XXX XXX 00` |
-| `POP`            | `00 SS 1100`  | `XXX 00X 01` |
 | `POP`            | `00 SS 1100`  | `XXX 1XX 01` |
 | `POP`            | `00 SS 1100`  | `XXX XXX 1X` |
 | `SLO`            | `00 SS 1100`  | `XXX 01X 01` |
@@ -82,8 +81,9 @@ These instructions are defined but explicitly marked as illegal because they don
 
 | Instruction      | 1st Byte      | 2nd Byte     |
 |------------------|---------------|--------------|
+| `POP`            | `00 SS 1100`  | `XXX 00X 01` |
 | `LEA`            | `00 SS 1110`  | `XXX XXX 00` |
-| `LEA`            | `00 SS 1110`  | `XXX 0XX 01` |
+| `LEA`            | `00 SS 1110`  | `XXX 00X 01` |
 | `LEA`            | `00 SS 1110`  | `XXX 111 01` |
 | `LEA`            | `00 SS 1110`  | `XXX XXX 11` |
 
