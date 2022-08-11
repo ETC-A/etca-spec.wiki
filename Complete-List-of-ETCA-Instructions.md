@@ -19,52 +19,73 @@ Bytes after the 3rd byte are omitted if they exist.
 
 # Defined Instructions
 
-| Instruction      | 1st Byte      | 2nd Byte     |
-|------------------|---------------|--------------|
-| `ADD`            | `0X SS 0000`  | `XXXX XXXX`  |
-| `SUB`            | `0X SS 0001`  | `XXXX XXXX`  |
-| `RSUB`           | `0X SS 0010`  | `XXXX XXXX`  |
-| `CMP`            | `0X SS 0011`  | `XXXX XXXX`  |
-| `OR`             | `0X SS 0100`  | `XXXX XXXX`  |
-| `XOR`            | `0X SS 0101`  | `XXXX XXXX`  |
-| `AND`            | `0X SS 0110`  | `XXXX XXXX`  |
-| `TEST`           | `0X SS 0111`  | `XXXX XXXX`  |
-| `MOVZ`           | `0X SS 1000`  | `XXXX XXXX`  |
-| `MOVS`           | `0X SS 1001`  | `XXXX XXXX`  |
-| `LOAD`           | `0X SS 1010`  | `XXXX XXXX`  |
-| `STORE`          | `0X SS 1011`  | `XXXX XXXX`  |
-| `POP`            | `00 SS 1100`  | `XXX XXX 00` |
-| `POP`            | `00 SS 1100`  | `XXX 1XX 01` |
-| `POP`            | `00 SS 1100`  | `XXX XXX 1X` |
-| `SLO`            | `00 SS 1100`  | `XXX 01X 01` |
-| `SLO`            | `01 SS 1100`  | `XXXX XXXX`  |
-| `PUSH`           | `0X SS 1101`  | `XXXX XXXX`  |
-| `LEA`            | `00 SS 1110`  | `XXX 10X 01` |
-| `LEA`            | `00 SS 1110`  | `XXX 110 01` |
-| `LEA`            | `00 SS 1110`  | `XXX XXX 10` |
-| `READCR`         | `00 SS 1110`  | `XXX 01X 01` |
-| `READCR`         | `01 SS 1110`  | `XXXX XXXX`  |
-| `IRET`           | `00 00 1111`  | `000 000 00` |
-| `INT`            | `00 0X 1111`  | `XXX XXX 1X` |
-| `WRITECR`        | `00 SS 1111`  | `XXX 01X 01` |
-| `WRITECR`        | `01 SS 1111`  | `XXXX XXXX`  |
-| `REL_IMM_JMPCC`  | `10 0 X XXXX` | `XXXX XXXX`  |
-| `NOP`            | `10 1 0 1110` |              |
-| `ABS_REG_JMPCC`  | `10 1 0 1111` | `XXX 0 XXXX` |
-| `ABS_REG_CALLCC` | `10 1 0 1111` | `XXX 1 XXXX` |
-| `REL_IMM_CALL`   | `10 1 1 XXXX` | `XXXX XXXX`  |
-| `ADC`            | `111 0 0000`  | `0X SS 0000` |
-| `SBB`            | `111 0 0000`  | `0X SS 0001` |
-| `RSBB`           | `111 0 0000`  | `0X SS 0010` |
-| `ROR`            | `111 0 0000`  | `0X SS 0011` |
-| `SHL`            | `111 0 0000`  | `0X SS 0100` |
-| `ROL`            | `111 0 0000`  | `0X SS 0101` |
-| `SHR`            | `111 0 0000`  | `0X SS 0110` |
-| `ASHR`           | `111 0 0000`  | `0X SS 0111` |
-| `REL_IMM_JMP`    | `111 10 0 XX` | `XXXX XXXX`  |
-| `ABS_IMM_JMP`    | `111 10 1 XX` | `XXXX XXXX`  |
-| `REL_IMM_CALL`   | `111 11 0 XX` | `XXXX XXXX`  |
-| `ABS_IMM_CALL`   | `111 11 1 XX` | `XXXX XXXX`  |
+| Instruction            | 1st Byte      | 2nd Byte     |
+|------------------------|---------------|--------------|
+| `ADD`                  | `0X SS 0000`  | `XXXX XXXX`  |
+| `SUB`                  | `0X SS 0001`  | `XXXX XXXX`  |
+| `RSUB`                 | `0X SS 0010`  | `XXXX XXXX`  |
+| `CMP`                  | `0X SS 0011`  | `XXXX XXXX`  |
+| `OR`                   | `0X SS 0100`  | `XXXX XXXX`  |
+| `XOR`                  | `0X SS 0101`  | `XXXX XXXX`  |
+| `AND`                  | `0X SS 0110`  | `XXXX XXXX`  |
+| `TEST`                 | `0X SS 0111`  | `XXXX XXXX`  |
+| `MOVZ`                 | `0X SS 1000`  | `XXXX XXXX`  |
+| `MOVS`                 | `0X SS 1001`  | `XXXX XXXX`  |
+| `LOAD`                 | `0X SS 1010`  | `XXXX XXXX`  |
+| `STORE`                | `0X SS 1011`  | `XXXX XXXX`  |
+| `POP`                  | `00 SS 1100`  | `XXX XXX 00` |
+| `POP`                  | `00 SS 1100`  | `XXX 1XX 01` |
+| `POP`                  | `00 SS 1100`  | `XXX XXX 1X` |
+| `SLO`                  | `00 SS 1100`  | `XXX 01X 01` |
+| `SLO`                  | `01 SS 1100`  | `XXXX XXXX`  |
+| `PUSH`                 | `0X SS 1101`  | `XXXX XXXX`  |
+| `LEA`                  | `00 SS 1110`  | `XXX 10X 01` |
+| `LEA`                  | `00 SS 1110`  | `XXX 110 01` |
+| `LEA`                  | `00 SS 1110`  | `XXX XXX 10` |
+| `READCR`               | `00 SS 1110`  | `XXX 01X 01` |
+| `READCR`               | `01 SS 1110`  | `XXXX XXXX`  |
+| `IRET`                 | `00 00 1111`  | `000 000 00` |
+| `ALLOC_ZERO`           | `00 00 1111`  | `010 BBB 00` |
+| `DCACHE_INVALIDATE`    | `00 00 1111`  | `011 BBB 00` |
+| `INT`                  | `00 0X 1111`  | `XXX XXX 1X` |
+| `WRITECR`              | `00 SS 1111`  | `XXX 01X 01` |
+| `WRITECR`              | `01 SS 1111`  | `XXXX XXXX`  |
+| `REL_IMM_JMPCC`        | `100 X 0XXX`  | `XXXX XXXX`  |
+| `REL_IMM_JMPCC`        | `100 X 10XX`  | `XXXX XXXX`  |
+| `REL_IMM_JMPCC`        | `100 X 110X`  | `XXXX XXXX`  |
+| `REL_IMM_JMPCC`        | `100 X 1110`  | `XXXX XXXX`  |
+| `NOP`                  | `100 0 1111`  | `0000 0000`  |
+| `CACHE_FLUSH_ALL`      | `100 0 1111`  | `0000 0001`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 001X`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 01XX`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 1XXX`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0001 XXXX`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `001X XXXX`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `01XX XXXX`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `1XXX XXXX`  |
+| `DATA_PREFETCH`        | `100 1 1111`  | `000 BBB 00` |
+| `INSTRUCTION_PREFETCH` | `100 1 1111`  | `000 BBB 01` |
+| `DCACHE_FLUSH`         | `100 1 1111`  | `000 BBB 10` |
+| `ICACHE_INVALIDATE`    | `100 1 1111`  | `000 BBB 11` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `001 XXX XX` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `01X XXX XX` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `1XX XXX XX` |
+| `NOP`                  | `1010 1110`   |              |
+| `ABS_REG_JMPCC`        | `1010 1111`   | `XXX 0 XXXX` |
+| `ABS_REG_CALLCC`       | `1010 1111`   | `XXX 1 XXXX` |
+| `REL_IMM_CALL`         | `1011 XXXX`   | `XXXX XXXX`  |
+| `ADC`                  | `111 0 0000`  | `0X SS 0000` |
+| `SBB`                  | `111 0 0000`  | `0X SS 0001` |
+| `RSBB`                 | `111 0 0000`  | `0X SS 0010` |
+| `ROR`                  | `111 0 0000`  | `0X SS 0011` |
+| `SHL`                  | `111 0 0000`  | `0X SS 0100` |
+| `ROL`                  | `111 0 0000`  | `0X SS 0101` |
+| `SHR`                  | `111 0 0000`  | `0X SS 0110` |
+| `ASHR`                 | `111 0 0000`  | `0X SS 0111` |
+| `REL_IMM_JMP`          | `111 10 0 XX` | `XXXX XXXX`  |
+| `ABS_IMM_JMP`          | `111 10 1 XX` | `XXXX XXXX`  |
+| `REL_IMM_CALL`         | `111 11 0 XX` | `XXXX XXXX`  |
+| `ABS_IMM_CALL`         | `111 11 1 XX` | `XXXX XXXX`  |
 
 # Defined Prefixes
 
@@ -87,7 +108,7 @@ These instructions are defined but explicitly marked as illegal because they don
 | `LEA`            | `00 SS 1110`  | `XXX 111 01` |
 | `LEA`            | `00 SS 1110`  | `XXX XXX 11` |
 
-# Undefined Instructions
+# Reserved Instructions
 
 | 1st Byte      | 2nd Byte     |
 |---------------|--------------|
@@ -109,23 +130,7 @@ These instructions are defined but explicitly marked as illegal because they don
 | `111 0 01XX`  | `XX XX XXXX` |
 | `111 0 1XXX`  | `XX XX XXXX` |
 
-# Undefined NOP Instructions
-
-These are the non-canonical NOP instructions which have not been given another purpose.
-
-| 1st Byte     | 2nd Byte     |
-|--------------|--------------|
-| `100 0 1111` | `0000 0001`  |
-| `100 0 1111` | `0000 001X`  |
-| `100 0 1111` | `0000 01XX`  |
-| `100 0 1111` | `0000 1XXX`  |
-| `100 0 1111` | `0001 XXXX`  |
-| `100 0 1111` | `001X XXXX`  |
-| `100 0 1111` | `01XX XXXX`  |
-| `100 0 1111` | `1XXX XXXX`  |
-| `100 1 1111` | `XXXX XXXX`  |
-
-# Undefined Prefixes
+# Reserved Prefixes
 
 | 1st Byte    |
 |-------------|
