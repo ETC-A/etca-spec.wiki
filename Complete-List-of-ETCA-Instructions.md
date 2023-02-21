@@ -36,7 +36,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `POP`                  | `00 SS 1100`  | `XXX XXX 00` |
 | `POP`                  | `00 SS 1100`  | `XXX 1XX 01` |
 | `POP`                  | `00 SS 1100`  | `XXX XXX 1X` |
-| `SLO`                  | `00 SS 1100`  | `XXX 01X 01` |
+| _unspecified_          | `00 SS 1100`  | `XXX 01X 01` |
 | `SLO`                  | `01 SS 1100`  | `XXXX XXXX`  |
 | `PUSH`                 | `0X SS 1101`  | `XXXX XXXX`  |
 | `LEA`                  | `00 SS 1110`  | `XXX 10X 01` |
@@ -56,7 +56,8 @@ Bytes after the 3rd byte are omitted if they exist.
 | `REL_IMM_JMP`          | `100 X 1110`  | `XXXX XXXX`  |
 | `NOP`                  | `100 0 1111`  | `0000 0000`  |
 | `CACHE_FLUSH_ALL`      | `100 0 1111`  | `0000 0001`  |
-| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 001X`  |
+| `HALT`                 | `100 0 1111`  | `0000 0010`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 0011`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 01XX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 1XXX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0001 XXXX`  |
