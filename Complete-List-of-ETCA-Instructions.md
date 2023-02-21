@@ -53,7 +53,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `REL_IMM_JMPCC`        | `100 X 0XXX`  | `XXXX XXXX`  |
 | `REL_IMM_JMPCC`        | `100 X 10XX`  | `XXXX XXXX`  |
 | `REL_IMM_JMPCC`        | `100 X 110X`  | `XXXX XXXX`  |
-| `REL_IMM_JMPCC`        | `100 X 1110`  | `XXXX XXXX`  |
+| `REL_IMM_JMP`          | `100 X 1110`  | `XXXX XXXX`  |
 | `NOP`                  | `100 0 1111`  | `0000 0000`  |
 | `CACHE_FLUSH_ALL`      | `100 0 1111`  | `0000 0001`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 001X`  |
