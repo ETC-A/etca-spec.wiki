@@ -45,6 +45,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `READCR`               | `00 SS 1110`  | `XXX 01X 01` |
 | `READCR`               | `01 SS 1110`  | `XXXX XXXX`  |
 | `IRET`                 | `00 00 1111`  | `000 000 00` |
+| `HALT`                 | `00 00 1111`  | `000 001 00` |
 | `ALLOC_ZERO`           | `00 00 1111`  | `010 BBB 00` |
 | `DCACHE_INVALIDATE`    | `00 00 1111`  | `011 BBB 00` |
 | `INT`                  | `00 0X 1111`  | `XXX XXX 1X` |
@@ -56,8 +57,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `REL_IMM_JMP`          | `100 X 1110`  | `XXXX XXXX`  |
 | `NOP`                  | `100 0 1111`  | `0000 0000`  |
 | `CACHE_FLUSH_ALL`      | `100 0 1111`  | `0000 0001`  |
-| `HALT`                 | `100 0 1111`  | `0000 0010`  |
-| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 0011`  |
+| `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 001x`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 01XX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0000 1XXX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `0001 XXXX`  |
@@ -113,7 +113,6 @@ These instructions are defined but explicitly marked as illegal because they don
 
 | 1st Byte      | 2nd Byte     |
 |---------------|--------------|
-| `00 00 1111`  | `000 001 00` |
 | `00 00 1111`  | `000 01X 00` |
 | `00 00 1111`  | `000 1XX 00` |
 | `00 00 1111`  | `001 XXX 00` |
