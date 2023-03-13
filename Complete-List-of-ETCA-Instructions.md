@@ -123,7 +123,10 @@ These instructions are defined but explicitly marked as illegal because they don
 | `00 XX 1111`  | `XXX 00X 01` |
 | `00 XX 1111`  | `XXX 1XX 01` |
 | `00 1X 1111`  | `XXX XXX 1X` |
-| `111 0 0000`  | `0X XX 1XXX` |
+| `111 0 0000`  | `00 00 1XXX` |
+| `111 0 0000`  | `00 01 XXXX` |
+| `111 0 0000`  | `00 1X XXXX` |
+| `111 0 0000`  | `01 XX XXXX` |
 | `111 0 0000`  | `1X XX XXXX` |
 | `111 0 0001`  | `XX XX XXXX` |
 | `111 0 001X`  | `XX XX XXXX` |
