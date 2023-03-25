@@ -17,4 +17,6 @@
 | `PRIV`            | `0x0C` |
 | `INT_RET_PRIV`    | `0x0D` |
 | `CACHE_LINE_SIZE` | `0x0E` |
-| `ADDRESS_MODE`    | `0x0F` |
+| `NO_CACHE_START`  | `0x0F` |
+| `NO_CACHE_END`    | `0x10` |
+| `ADDRESS_MODE`    | `0x11` |
