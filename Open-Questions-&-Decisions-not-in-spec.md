@@ -6,3 +6,6 @@ For discussions that happen in discord that don't lead to a concrete answer or t
 |Rework MO2 to allow for ``[d8], i8`` or similar 8bit displacement-immediate modes | Probably decision reached, no | [last](https://discord.com/channels/828292123936948244/946806826756882552/1084890046106177730) |
 |Remove some/all of the SS=00 encodings for jump and calls in the Extended Opcode extension. | | [link](https://discord.com/channels/828292123936948244/946806826756882552/1084886344465125457) [last](https://discord.com/channels/828292123936948244/946806826756882552/1084887349529415690)|
 |Redefine base-isa `test` instruction to be (r)(n)imply to make it better work the jobs it's designed for. | | [link](https://discord.com/channels/828292123936948244/946806826756882552/1008149422061928630) |
+|the `INT` instruction has special syntax. Is that needed?|revisit if relevant 🙃|[link](https://discord.com/channels/828292123936948244/946806826756882552/1099888531595346011) [last](https://discord.com/channels/828292123936948244/946806826756882552/1099897143680045106)|
+|Maybe rework Interrupts to use IVT?|probably not|[link](https://discord.com/channels/828292123936948244/946806826756882552/1099901332829249617)|
+|How should `NO_CACHE` affect instruction loading/caching/buffering?| |[link](https://discord.com/channels/828292123936948244/946806826756882552/1099447017480146974)|
