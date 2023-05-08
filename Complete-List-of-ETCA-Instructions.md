@@ -42,14 +42,14 @@ Bytes after the 3rd byte are omitted if they exist.
 | `LEA`                  | `00 SS 1110`  | `XXX 10X 01` |
 | `LEA`                  | `00 SS 1110`  | `XXX 110 01` |
 | `LEA`                  | `00 SS 1110`  | `XXX XXX 10` |
-| `READCR`               | `00 SS 1110`  | `XXX 01X 01` |
+| `READCR`               | `00 SS 1110`  | `XXX 0XX 01` |
 | `READCR`               | `01 SS 1110`  | `XXXX XXXX`  |
 | `IRET`                 | `00 00 1111`  | `000 000 00` |
 | `HALT`                 | `00 00 1111`  | `000 001 00` |
 | `ALLOC_ZERO`           | `00 00 1111`  | `010 BBB 00` |
 | `DCACHE_INVALIDATE`    | `00 00 1111`  | `011 BBB 00` |
 | `INT`                  | `00 0X 1111`  | `XXX XXX 1X` |
-| `WRITECR`              | `00 SS 1111`  | `XXX 01X 01` |
+| `WRITECR`              | `00 SS 1111`  | `XXX 0XX 01` |
 | `WRITECR`              | `01 SS 1111`  | `XXXX XXXX`  |
 | `REL_IMM_JMPCC`        | `100 X 0XXX`  | `XXXX XXXX`  |
 | `REL_IMM_JMPCC`        | `100 X 10XX`  | `XXXX XXXX`  |
@@ -106,7 +106,6 @@ These instructions are defined but explicitly marked as illegal because they don
 |------------------|---------------|--------------|
 | `POP`            | `00 SS 1100`  | `XXX 00X 01` |
 | `LEA`            | `00 SS 1110`  | `XXX XXX 00` |
-| `LEA`            | `00 SS 1110`  | `XXX 00X 01` |
 | `LEA`            | `00 SS 1110`  | `XXX 111 01` |
 | `LEA`            | `00 SS 1110`  | `XXX XXX 11` |
 
