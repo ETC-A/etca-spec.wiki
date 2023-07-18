@@ -6,7 +6,7 @@
 | `CPUID2`          | `0x01` | Implementation Specific | [Base](https://github.com/ETC-A/etca-spec/blob/main/base-isa.md) |
 | `FEAT`            | `0x02` | Implementation Specific | [Base](https://github.com/ETC-A/etca-spec/blob/main/base-isa.md) |
 | `FLAGS`           | `0x03` | _Unspecified_           | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
-| `INT_PC`          | `0x04` | `0x8000`                | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
+| `INT_PC`          | `0x04` | _Unspecified_           | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
 | `INT_SP`          | `0x05` | _Unspecified_           | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
 | `INT_MASK`        | `0x06` | `0`                     | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
 | `INT_PENDING`     | `0x07` | `0`                     | [Interrupts](https://github.com/ETC-A/etca-spec/tree/main/extensions/interrupts) |
