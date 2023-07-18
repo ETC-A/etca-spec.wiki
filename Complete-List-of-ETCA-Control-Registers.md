@@ -19,4 +19,4 @@
 | `CACHE_LINE_SIZE` | `0x0E` | Implementation Specific | No           | R   | [Cache Instructions](https://github.com/ETC-A/etca-spec/tree/main/extensions/cache-instructions) |
 | `NO_CACHE_START`  | `0x0F` | `0`                     | Yes          | R/W | [Cache Instructions](https://github.com/ETC-A/etca-spec/tree/main/extensions/cache-instructions) |
 | `NO_CACHE_END`    | `0x10` | `-CR[CACHE_LINE_SIZE]`  | Yes          | R/W | [Cache Instructions](https://github.com/ETC-A/etca-spec/tree/main/extensions/cache-instructions) |
-| `ADDRESS_MODE`    | `0x11` | `0`                     | Yes          | R/W | [32 Bit Addresses](https://github.com/ETC-A/etca-spec/tree/main/extensions/32-bit-address-space) |
+| `ADDRESS_MODE`    | `0x11` | `0`                     | Yes          | R/W | [Address Mode](https://github.com/ETC-A/etca-spec/tree/main/extensions/mode-control-register.md) |
