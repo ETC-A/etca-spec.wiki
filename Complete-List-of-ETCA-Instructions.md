@@ -79,7 +79,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `ADC`                  | `111 0 0000`  | `0X SS 0000` |
 | `SBB`                  | `111 0 0000`  | `0X SS 0001` |
 | `RSBB`                 | `111 0 0000`  | `0X SS 0010` |
-| `ASR`                  | `111 0 0000`  | `0X SS 0011` |
+| `ASR/ASHR`             | `111 0 0000`  | `0X SS 0011` |
 | `ROL`                  | `111 0 0000`  | `0X SS 0100` |
 | `ROR`                  | `111 0 0000`  | `0X SS 0101` |
 | `RCL`                  | `111 0 0000`  | `0X SS 0110` |
