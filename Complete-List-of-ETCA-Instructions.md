@@ -79,11 +79,21 @@ Bytes after the 3rd byte are omitted if they exist.
 | `ADC`                  | `111 0 0000`  | `0X SS 0000` |
 | `SBB`                  | `111 0 0000`  | `0X SS 0001` |
 | `RSBB`                 | `111 0 0000`  | `0X SS 0010` |
-| `ROR`                  | `111 0 0000`  | `0X SS 0011` |
-| `SHL`                  | `111 0 0000`  | `0X SS 0100` |
-| `ROL`                  | `111 0 0000`  | `0X SS 0101` |
-| `SHR`                  | `111 0 0000`  | `0X SS 0110` |
-| `ASHR`                 | `111 0 0000`  | `0X SS 0111` |
+| `ASR`                  | `111 0 0000`  | `0X SS 0011` |
+| `ROL`                  | `111 0 0000`  | `0X SS 0100` |
+| `ROR`                  | `111 0 0000`  | `0X SS 0101` |
+| `RCL`                  | `111 0 0000`  | `0X SS 0110` |
+| `RCR`                  | `111 0 0000`  | `0X SS 0111` |
+| `SHL`                  | `111 0 0000`  | `0X SS 1000` |
+| `SHR`                  | `111 0 0000`  | `0X SS 1001` |
+| `UDIV`                 | `111 0 0000`  | `1X SS 1000` |
+| `SDIV`                 | `111 0 0000`  | `1X SS 1001` |
+| `UREM`                 | `111 0 0000`  | `1X SS 1010` |
+| `SREM`                 | `111 0 0000`  | `1X SS 1011` |
+| `UMUL`                 | `111 0 0000`  | `1X SS 1100` |
+| `SMUL`                 | `111 0 0000`  | `1X SS 1101` |
+| `UHMUL`                | `111 0 0000`  | `1X SS 1110` |
+| `SHMUL`                | `111 0 0000`  | `1X SS 1111` |
 | `REL_IMM_JMP`          | `111 10 0 XX` | `XXXX XXXX`  |
 | `ABS_IMM_JMP`          | `111 10 1 XX` | `XXXX XXXX`  |
 | `REL_IMM_CALL`         | `111 11 0 XX` | `XXXX XXXX`  |
@@ -122,8 +132,9 @@ These instructions are defined but explicitly marked as illegal because they don
 | `00 1X 1111`  | `XXX XXX 00` |
 | `00 XX 1111`  | `XXX 1XX 01` |
 | `00 1X 1111`  | `XXX XXX 1X` |
-| `111 0 0000`  | `0X XX 1XXX` |
-| `111 0 0000`  | `1X XX XXXX` |
+| `111 0 0000`  | `0X XX 101X` |
+| `111 0 0000`  | `0X XX 11XX` |
+| `111 0 0000`  | `1X XX 1XXX` |
 | `111 0 0001`  | `XX XX XXXX` |
 | `111 0 001X`  | `XX XX XXXX` |
 | `111 0 01XX`  | `XX XX XXXX` |
