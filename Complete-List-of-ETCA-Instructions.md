@@ -48,7 +48,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `DCACHE_INVALIDATE`    | `00 SS 1111`  | `AAA 001 00` |
 | `SYSCALL`              | `00 00 1111`  | `000 100 01` |
 | `ERET`                 | `00 01 1111`  | `000 100 01` |
-| `HALT`                 | `00 10 1111`  | `000 100 01` |
+| `WAIT`                 | `00 10 1111`  | `000 100 01` |
 | `CACHE_INVALIDATE_ALL` | `00 11 1111`  | `000 100 01` |
 | `WRITECR`              | `00 SS 1111`  | `XXX 0XX 01` |
 | `WRITECR`              | `01 SS 1111`  | `XXXX XXXX`  |
