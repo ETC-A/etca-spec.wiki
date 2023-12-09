@@ -9,3 +9,4 @@ For discussions that happen in discord that don't lead to a concrete answer or t
 |the `INT` instruction has special syntax. Is that needed?|revisit if relevant 🙃|[link](https://discord.com/channels/828292123936948244/946806826756882552/1099888531595346011) [last](https://discord.com/channels/828292123936948244/946806826756882552/1099897143680045106)|
 |Maybe rework Interrupts to use IVT?|probably not|[link](https://discord.com/channels/828292123936948244/946806826756882552/1099901332829249617)|
 |How should `NO_CACHE` affect instruction loading/caching/buffering?| |[link](https://discord.com/channels/828292123936948244/946806826756882552/1099447017480146974)|
+|Talk about instruction alignment in base-isa and VWI|Decision reached, just needs to be added|https://discord.com/channels/828292123936948244/946806826756882552/1177638714588020867|
