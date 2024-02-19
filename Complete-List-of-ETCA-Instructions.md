@@ -7,6 +7,7 @@ Bytes after the 3rd byte are omitted if they exist.
 | `Register-Register`       | `00 SS CCCC`  | `AAA BBB MM`  | `???? ????`  |
 | `Register-Immediate`      | `01 SS CCCC`  | `AAA IIIII`   |              |
 | `Relative Immediate Jump` | `10 0 D CCCC` | `DDDD DDDD`   |              |
+| `Single Byte NOP`         | `10 1 0 1110` |               |              |
 | `Absolute Register Jump`  | `10 1 0 1111` | `AAA 0 CCCC`  |              |
 | `Absolute Register Call`  | `10 1 0 1111` | `AAA 1 CCCC`  |              |
 | `Relative Immediate Call` | `10 1 1 DDDD` | `DDDD DDDD`   |              |
