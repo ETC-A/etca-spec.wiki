@@ -1,1 +1,2 @@
 - Study on which instructions are used in real world x86 programs: https://oscarlab.github.io/papers/instrpop-systor19.pdf
+- Overview of x86 micro architectures and their execution timings: https://www.agner.org/optimize/instruction_tables.pdf
