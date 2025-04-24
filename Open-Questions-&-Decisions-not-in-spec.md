@@ -10,4 +10,4 @@ For discussions that happen in discord that don't lead to a concrete answer or t
 |Maybe rework Interrupts to use IVT?|probably not|[link](https://discord.com/channels/828292123936948244/946806826756882552/1099901332829249617)|
 |How should `NO_CACHE` affect instruction loading/caching/buffering?| |[link](https://discord.com/channels/828292123936948244/946806826756882552/1099447017480146974)|
 |Talk about instruction alignment in base-isa and VWI|Decision reached, just needs to be added|https://discord.com/channels/828292123936948244/946806826756882552/1177638714588020867|
-|Modify EXOP to use fewer bits to free up encoding space in the first byte - probably 1110 00CC |https://discord.com/channels/828292123936948244/946806826756882552/1365077895436828752| Likely|
+|Modify EXOP to use fewer bits to free up encoding space in the first byte - probably 1110 00CC | Likely| [link](https://discord.com/channels/828292123936948244/946806826756882552/1365077895436828752) (in the middle of long discussions about the vector extension)|
