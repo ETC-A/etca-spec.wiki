@@ -66,13 +66,13 @@ Bytes after the 3rd byte are omitted if they exist.
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `001X XXXX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `01XX XXXX`  |
 | `NONCANONICAL_NOP`     | `100 0 1111`  | `1XXX XXXX`  |
-| `DATA_PREFETCH`        | `100 1 1111`  | `000 BBB 00` |
-| `INSTRUCTION_PREFETCH` | `100 1 1111`  | `000 BBB 01` |
-| `DCACHE_FLUSH`         | `100 1 1111`  | `000 BBB 10` |
-| `ICACHE_INVALIDATE`    | `100 1 1111`  | `000 BBB 11` |
-| `NONCANONICAL_NOP`     | `100 1 1111`  | `001 XXX XX` |
-| `NONCANONICAL_NOP`     | `100 1 1111`  | `01X XXX XX` |
-| `NONCANONICAL_NOP`     | `100 1 1111`  | `1XX XXX XX` |
+| `DATA_PREFETCH`        | `100 1 1111`  | `AAA 000 00` |
+| `INSTRUCTION_PREFETCH` | `100 1 1111`  | `AAA 000 01` |
+| `DCACHE_FLUSH`         | `100 1 1111`  | `AAA 000 10` |
+| `ICACHE_INVALIDATE`    | `100 1 1111`  | `AAA 000 11` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `XXX 001 XX` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `XXX 01X XX` |
+| `NONCANONICAL_NOP`     | `100 1 1111`  | `XXX 1XX XX` |
 | `NOP`                  | `1010 1110`   |              |
 | `ABS_REG_JMPCC`        | `1010 1111`   | `XXX 0 XXXX` |
 | `ABS_REG_CALLCC`       | `1010 1111`   | `XXX 1 XXXX` |
